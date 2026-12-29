@@ -1,0 +1,6 @@
+sale_id,store_id,sale_date,category,product,quantity,unit_price
+S001,ST01,2026-12-28,toys,puzzle,2,15.50
+S002,ST01,2026-12-28,toys,puzzle,-1,15.50
+S003,ST02,28/12/2026,home,lamp,1,30
+S001,ST01,2026-12-28,toys,puzzle,2,15.50
+S004,ST02,2030-01-01,home,lamp,1,30
